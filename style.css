@@ -1,0 +1,102 @@
+*{
+    margin:0;
+    padding:0;
+    font-family: Arial, sans-serif;
+}
+
+/* Header */
+.header{
+    background:#1877f2;
+    padding:15px;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.header input{
+    width:250px;
+    padding:7px;
+    border:none;
+    border-radius:20px;
+}
+
+/* Layout */
+.container{
+    display:flex;
+    background:#f0f2f5;
+    height:100vh;
+}
+
+/* Sidebar */
+.sidebar{
+    width:25%;
+    background:white;
+    padding:20px;
+}
+
+.profile{
+    text-align:center;
+}
+
+.profile img{
+    width:80px;
+    border-radius:50%;
+}
+
+.sidebar ul{
+    list-style:none;
+    margin-top:20px;
+}
+
+.sidebar li{
+    padding:10px;
+    cursor:pointer;
+}
+
+.sidebar li:hover{
+    background:#f0f2f5;
+    border-radius:5px;
+}
+
+/* Feed */
+.feed{
+    width:75%;
+    padding:20px;
+}
+
+/* Post box */
+.post-box{
+    background:white;
+    padding:15px;
+    border-radius:10px;
+    display:flex;
+    gap:10px;
+}
+
+.post-box input{
+    flex:1;
+    padding:10px;
+    border-radius:20px;
+    border:1px solid #ccc;
+}
+
+.post-box button{
+    background:#1877f2;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:20px;
+}
+
+/* Posts */
+.post{
+    background:white;
+    margin-top:20px;
+    padding:15px;
+    border-radius:10px;
+}
+
+.post h4{
+    margin-bottom:5px;
+}
